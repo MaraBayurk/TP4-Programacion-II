@@ -1,2 +1,7 @@
 # TP4-Programacion-II
-TP 4 Programacion II - UTN
+
+PROGRAMACIÓN II
+
+Trabajo Práctico N.º 4: Programación Orientada a Objetos II
+
+Alumno: Bayurk Mara Valentina
